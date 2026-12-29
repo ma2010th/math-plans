@@ -4,9 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>بوابة الخطة العلاجية - الرياضيات (ثاني متوسط)</title>
-  <!-- Tailwind CSS للتصميم المتجاوب -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- خط عربي واضح وحديث -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
@@ -32,77 +30,25 @@
     }
   </script>
   <style>
-    * {
-      box-sizing: border-box;
-      font-family: 'Tajawal', 'Simplified Arabic', Arial, sans-serif;
-    }
-
-    body {
-      background-color: #F4F6FA;
-      color: #0F2A5F;
-      min-height: 100vh;
-    }
-
-    /* تنسيق الكسور العربية بخط أفقي */
-    .frac {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      vertical-align: middle;
-      margin: 0 0.2rem;
-      line-height: 1.1;
-      font-weight: 700;
-    }
-    .frac > .num {
-      border-bottom: 2px solid currentColor;
-      padding: 0 0.35rem 0.1rem;
-    }
-    .frac > .den {
-      padding: 0.1rem 0.35rem 0;
-    }
-
-    /* تنسيق شاشة الطباعة النظيفة */
+    * { box-sizing: border-box; font-family: 'Tajawal', 'Simplified Arabic', Arial, sans-serif; }
+    body { background-color: #F4F6FA; color: #0F2A5F; min-height: 100vh; }
+    .frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 0.2rem; line-height: 1.1; font-weight: 700; }
+    .frac > .num { border-bottom: 2px solid currentColor; padding: 0 0.35rem 0.1rem; }
+    .frac > .den { padding: 0.1rem 0.35rem 0; }
     @media print {
-      body {
-        background: #ffffff !important;
-        color: #000000 !important;
-      }
-      .no-print {
-        display: none !important;
-      }
-      .print-card {
-        box-shadow: none !important;
-        border: 1px solid #cbd5e1 !important;
-        break-inside: avoid;
-      }
-      .print-header {
-        background: #0F2A5F !important;
-        color: #ffffff !important;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-      .badge-print {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-      input[type="checkbox"] {
-        accent-color: #0F2A5F;
-      }
+      body { background: #ffffff !important; color: #000000 !important; }
+      .no-print { display: none !important; }
+      .print-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .print-header { background: #0F2A5F !important; color: #ffffff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .badge-print { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      input[type="checkbox"] { accent-color: #0F2A5F; }
     }
-
-    /* حركة ناعمة للظهور */
-    .fade-in {
-      animation: fadeIn 0.35s ease-out;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+    .fade-in { animation: fadeIn 0.35s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
   </style>
 </head>
 <body class="flex flex-col min-h-screen">
 
-  <!-- الترويسة الرسمية -->
   <header class="print-header bg-gradient-to-l from-nassr-dark via-nassr-navy to-nassr-blue text-white shadow-lg border-b-4 border-nassr-gold">
     <div class="max-w-6xl mx-auto px-4 py-4 md:py-5">
       <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-right">
@@ -115,84 +61,50 @@
             </svg>
           </div>
           <div>
-            <h1 class="text-xl md:text-2xl font-extrabold tracking-tight text-white">
-              بوابة الخطة العلاجية - الرياضيات
-            </h1>
-            <p class="text-xs md:text-sm text-nassr-goldLight font-medium mt-0.5">
-              الصف الثاني المتوسط • الفترة الثانية
-            </p>
+            <h1 class="text-xl md:text-2xl font-extrabold tracking-tight text-white">بوابة الخطة العلاجية - الرياضيات</h1>
+            <p class="text-xs md:text-sm text-nassr-goldLight font-medium mt-0.5">الصف الثاني المتوسط</p>
           </div>
         </div>
-
         <div class="text-xs md:text-sm bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2.5 border border-white/15 leading-relaxed">
           <div class="font-bold text-nassr-gold">متوسطة عدي بن حاتم | الإدارة العامة للتعليم بجدة</div>
-          <div class="text-white/90">الأستاذ عبدالمحيي حجاج السلمي • الفصل الدراسي الأول ١٤٤٧-١٤٤٨هـ</div>
+          <div class="text-white/90">الأستاذ عبد المحيي السلمي • الفصل الدراسي الأول ١٤٤٧-١٤٤٨هـ</div>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- إشعار عائم لنسخ الرابط (Toast) -->
   <div id="toast" class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-nassr-navy text-white border-2 border-nassr-gold px-5 py-3 rounded-2xl shadow-2xl text-sm font-bold flex items-center gap-2">
     <span class="text-nassr-gold text-lg">✓</span>
     <span id="toast-msg">تم نسخ رابط الطالب بنجاح!</span>
   </div>
 
-  <!-- المحتوى الرئيسي -->
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 md:py-8">
 
-    <!-- ==================== شاشة الدخول (عند عدم وجود معاملات) ==================== -->
+    <!-- شاشة الدخول (بدون رقم الهوية) -->
     <section id="login-view" class="fade-in max-w-3xl mx-auto">
       <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
         <div class="bg-nassr-navy px-6 py-5 text-white flex items-center justify-between border-b-4 border-nassr-gold">
           <div>
             <h2 class="text-xl font-extrabold">مرحباً بك يا بطل في بوابة التحسين والعلاج</h2>
-            <p class="text-sm text-nassr-goldLight mt-1">أدخل رقم هويتك أو اختر اسمك للوصول إلى خطتك العلاجية وأوراق العمل الخاصة بك</p>
+            <p class="text-sm text-nassr-goldLight mt-1">اختر فصلك واسمك مباشرةً للوصول إلى خطتك العلاجية وأوراق العمل الخاصة بك</p>
           </div>
-          <div class="hidden sm:flex w-12 h-12 rounded-xl bg-nassr-gold/20 border border-nassr-gold/40 items-center justify-center text-nassr-gold text-2xl font-black">
-            ∑
-          </div>
+          <div class="hidden sm:flex w-12 h-12 rounded-xl bg-nassr-gold/20 border border-nassr-gold/40 items-center justify-center text-nassr-gold text-2xl font-black">∑</div>
         </div>
 
         <div class="p-6 md:p-8 space-y-6">
-          <!-- طريقة 1: إدخال رقم الهوية -->
-          <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200">
-            <label for="input-id" class="block text-sm font-extrabold text-nassr-navy mb-2">
-              ١) الدخول السريع برقم الهوية:
-            </label>
-            <div class="flex flex-col sm:flex-row gap-3">
-              <input id="input-id" type="text" placeholder="أدخل رقم الهوية هنا (مثال: 1168127890)"
-                class="flex-1 px-4 py-3 rounded-xl border-2 border-slate-300 focus:border-nassr-navy focus:outline-none text-base bg-white transition">
-              <button onclick="loginById()"
-                class="bg-nassr-navy hover:bg-nassr-blue text-nassr-gold font-extrabold px-6 py-3 rounded-xl shadow-md transition active:scale-95 whitespace-nowrap">
-                عرض خطتي العلاجية
-              </button>
-            </div>
-            <p id="login-error" class="hidden text-red-600 text-xs font-bold mt-2">
-              ⚠️ لم يتم العثور على رقم الهوية في قائمة الخطة العلاجية. تأكد من الرقم أو اختر اسمك من القائمة أدناه.
-            </p>
-          </div>
-
-          <div class="flex items-center gap-3 text-slate-400 text-xs font-bold">
-            <div class="h-px flex-1 bg-slate-200"></div>
-            أو اختر فصلك واسمك مباشرة
-            <div class="h-px flex-1 bg-slate-200"></div>
-          </div>
-
-          <!-- طريقة 2: اختيار الفصل والاسم -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="select-class" class="block text-sm font-extrabold text-nassr-navy mb-2">٢) اختر الفصل:</label>
+              <label for="select-class" class="block text-sm font-extrabold text-nassr-navy mb-2">١) اختر الفصل:</label>
               <select id="select-class" onchange="populateStudentsByClass()"
                 class="w-full px-4 py-3 rounded-xl border-2 border-slate-300 focus:border-nassr-navy focus:outline-none bg-white text-sm font-medium">
                 <option value="">-- اختر الفصل --</option>
-                <option value="30">ثاني ثالث (فصل 30)</option>
-                <option value="40">ثانية رابع (فصل 40)</option>
-                <option value="50">ثاني خامس (فصل 50)</option>
+                <option value="2-3">ثاني متوسط - ثاني ثالث</option>
+                <option value="2-4">ثاني متوسط - ثاني رابع</option>
+                <option value="2-5">ثاني متوسط - ثاني خامس</option>
               </select>
             </div>
             <div>
-              <label for="select-student" class="block text-sm font-extrabold text-nassr-navy mb-2">اختر اسم الطالب:</label>
+              <label for="select-student" class="block text-sm font-extrabold text-nassr-navy mb-2">٢) اختر اسم الطالب:</label>
               <select id="select-student" disabled
                 class="w-full px-4 py-3 rounded-xl border-2 border-slate-300 focus:border-nassr-navy focus:outline-none bg-white text-sm font-medium disabled:bg-slate-100 disabled:text-slate-400">
                 <option value="">-- اختر الفصل أولاً --</option>
@@ -205,22 +117,18 @@
             عرض خطتي العلاجية الآن
           </button>
 
-          <!-- طريقة 3: الدخول المباشر حسب المستوى -->
           <div class="pt-4 border-t border-slate-200">
             <p class="text-sm font-extrabold text-nassr-navy mb-3">٣) أو استعرض الخطة العامة حسب المستوى:</p>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              <button onclick="openLevelView('zero')"
-                class="p-3.5 rounded-xl border-2 border-red-200 bg-red-50 hover:bg-red-100 text-red-900 font-bold text-sm transition text-center">
+              <button onclick="openLevelView('zero')" class="p-3.5 rounded-xl border-2 border-red-200 bg-red-50 hover:bg-red-100 text-red-900 font-bold text-sm transition text-center">
                 مستوى الصفر / الغياب
                 <span class="block text-xs font-normal text-red-700 mt-0.5">(٠ من ٢٠)</span>
               </button>
-              <button onclick="openLevelView('critical')"
-                class="p-3.5 rounded-xl border-2 border-orange-200 bg-orange-50 hover:bg-orange-100 text-orange-900 font-bold text-sm transition text-center">
+              <button onclick="openLevelView('critical')" class="p-3.5 rounded-xl border-2 border-orange-200 bg-orange-50 hover:bg-orange-100 text-orange-900 font-bold text-sm transition text-center">
                 مستوى الضعف الشديد
                 <span class="block text-xs font-normal text-orange-700 mt-0.5">(١ – ٥ من ٢٠)</span>
               </button>
-              <button onclick="openLevelView('low')"
-                class="p-3.5 rounded-xl border-2 border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-900 font-bold text-sm transition text-center">
+              <button onclick="openLevelView('low')" class="p-3.5 rounded-xl border-2 border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-900 font-bold text-sm transition text-center">
                 مستوى التحسين والدعم
                 <span class="block text-xs font-normal text-amber-700 mt-0.5">(٦ – ٩ من ٢٠)</span>
               </button>
@@ -229,7 +137,6 @@
         </div>
       </div>
 
-      <!-- لوحة إحصائية سريعة -->
       <div class="mt-6 grid grid-cols-3 gap-3 md:gap-4 text-center">
         <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
           <div class="text-2xl font-black text-nassr-navy">٢٨</div>
@@ -240,50 +147,38 @@
           <div class="text-xs font-bold text-slate-500 mt-1">فصول دراسية</div>
         </div>
         <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200">
-          <div class="text-2xl font-black text-nassr-navy">١٠٠٪</div>
-          <div class="text-xs font-bold text-slate-500 mt-1">خطة فردية تفاعلية</div>
+          <div class="text-2xl font-black text-nassr-navy">٧</div>
+          <div class="text-xs font-bold text-slate-500 mt-1">دروس مستهدفة</div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== لوحة الطالب والخطة العلاجية ==================== -->
+    <!-- لوحة الطالب -->
     <section id="dashboard-view" class="hidden fade-in space-y-6">
-
-      <!-- شريط الأزرار العلوي -->
       <div class="no-print flex flex-wrap items-center justify-between gap-3">
-        <button onclick="goBackHome()"
-          class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-nassr-navy border border-slate-300 px-4 py-2.5 rounded-xl text-sm font-bold shadow-sm transition">
+        <button onclick="goBackHome()" class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-nassr-navy border border-slate-300 px-4 py-2.5 rounded-xl text-sm font-bold shadow-sm transition">
           → العودة لشاشة الدخول
         </button>
-
         <div class="flex flex-wrap items-center gap-2">
-          <button id="btn-copy-link" onclick="copyStudentLink()"
-            class="inline-flex items-center gap-2 bg-nassr-navy hover:bg-nassr-blue text-nassr-gold px-4 py-2.5 rounded-xl text-sm font-bold shadow-sm transition active:scale-95">
+          <button onclick="copyStudentLink()" class="inline-flex items-center gap-2 bg-nassr-navy hover:bg-nassr-blue text-nassr-gold px-4 py-2.5 rounded-xl text-sm font-bold shadow-sm transition active:scale-95">
             🔗 نسخ رابط الطالب المباشر
           </button>
-          <button onclick="window.print()"
-            class="inline-flex items-center gap-2 bg-nassr-gold hover:bg-nassr-goldLight text-nassr-navy px-4 py-2.5 rounded-xl text-sm font-extrabold shadow-sm transition active:scale-95">
+          <button onclick="window.print()" class="inline-flex items-center gap-2 bg-nassr-gold hover:bg-nassr-goldLight text-nassr-navy px-4 py-2.5 rounded-xl text-sm font-extrabold shadow-sm transition active:scale-95">
             🖨️ طباعة خطتي العلاجية
           </button>
         </div>
       </div>
 
-      <!-- بطاقة الطالب -->
       <div class="print-card bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden">
         <div class="bg-nassr-navy text-white p-6 md:p-7 flex flex-col md:flex-row md:items-center justify-between gap-5 border-b-4 border-nassr-gold">
           <div>
-            <div id="level-badge" class="badge-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold mb-3 bg-nassr-gold text-nassr-navy">
-              التصنيف
-            </div>
+            <div id="level-badge" class="badge-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold mb-3 bg-nassr-gold text-nassr-navy">التصنيف</div>
             <h2 id="student-name" class="text-2xl md:text-3xl font-black text-white">اسم الطالب</h2>
-            <p id="student-meta" class="text-sm text-nassr-goldLight font-medium mt-1.5">
-              الفصل • رقم الهوية
-            </p>
+            <p id="student-meta" class="text-sm text-nassr-goldLight font-medium mt-1.5">الفصل</p>
           </div>
-
           <div class="flex items-center gap-4 bg-white/10 backdrop-blur-sm rounded-2xl px-6 py-4 border border-white/15 shrink-0 self-start md:self-auto">
             <div class="text-center">
-              <div class="text-xs text-white/80 font-bold">درجة اختبار الفترة</div>
+              <div class="text-xs text-white/80 font-bold">الدرجة</div>
               <div class="text-3xl md:text-4xl font-black text-nassr-gold mt-0.5">
                 <span id="student-score">٠</span>
                 <span class="text-lg text-white/70 font-bold">/ ٢٠</span>
@@ -291,24 +186,19 @@
             </div>
           </div>
         </div>
-
         <div class="p-5 md:p-6 bg-slate-50 border-b border-slate-200">
-          <p id="student-encouragement" class="text-sm md:text-base font-bold text-nassr-navy leading-relaxed">
-            رسالة تشجيعية وتوجيهية للطالب.
-          </p>
+          <p id="student-encouragement" class="text-sm md:text-base font-bold text-nassr-navy leading-relaxed"></p>
         </div>
       </div>
 
-      <!-- القسم 1: جدول الخطة العلاجية الأسبوعية -->
+      <!-- أولاً: الخطة العلاجية الأسبوعية -->
       <div class="print-card bg-white rounded-3xl shadow-md border border-slate-200 p-5 md:p-7">
         <div class="flex items-center justify-between mb-4 border-b border-slate-100 pb-3">
           <h3 class="text-lg md:text-xl font-extrabold text-nassr-navy flex items-center gap-2">
             <span class="w-3 h-7 bg-nassr-gold rounded-full inline-block"></span>
             أولاً: الخطة العلاجية الأسبوعية
           </h3>
-          <span class="text-xs font-bold bg-nassr-navy/10 text-nassr-navy px-3 py-1 rounded-lg">الفترة الثانية</span>
         </div>
-
         <div class="overflow-x-auto">
           <table class="w-full text-sm border-collapse">
             <thead>
@@ -319,337 +209,301 @@
                 <th class="p-3 text-center rounded-tl-xl font-bold w-32">موعد التقييم</th>
               </tr>
             </thead>
-            <tbody id="plan-table-body" class="divide-y divide-slate-200">
-              <!-- يتم التوليد عبر JavaScript -->
-            </tbody>
+            <tbody id="plan-table-body" class="divide-y divide-slate-200"></tbody>
           </table>
         </div>
       </div>
 
-      <!-- القسم 2: قائمة المهام (Checklist) مع الحفظ التلقائي -->
+      <!-- ثانياً: بطاقات ملخص الدروس المستهدفة (٧ دروس) -->
+      <div class="print-card bg-white rounded-3xl shadow-md border border-slate-200 p-5 md:p-7">
+        <div class="flex items-center justify-between mb-4 border-b border-slate-100 pb-3">
+          <h3 class="text-lg md:text-xl font-extrabold text-nassr-navy flex items-center gap-2">
+            <span class="w-3 h-7 bg-nassr-gold rounded-full inline-block"></span>
+            ثانياً: ملخص قوانين الدروس المستهدفة
+          </h3>
+          <span class="text-xs font-bold bg-emerald-100 text-emerald-800 px-3 py-1 rounded-lg">٧ دروس للمراجعة السريعة</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- الانسحاب -->
+          <div class="rounded-2xl border-2 border-blue-200 bg-blue-50/60 p-4 md:p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-8 h-8 rounded-xl bg-nassr-navy text-nassr-gold flex items-center justify-center font-black text-sm">١</span>
+              <h4 class="font-extrabold text-nassr-navy text-base">الانسحاب في المستوى الإحداثي</h4>
+            </div>
+            <p class="text-xs md:text-sm text-slate-700 leading-relaxed mb-2">
+              هو انتقال الشكل من موقع إلى آخر دون تدويره أو قلبه (يحافظ على القياسات والشكل).
+            </p>
+            <div class="bg-white rounded-xl p-3 border border-blue-200 text-xs md:text-sm font-bold text-nassr-navy space-y-1">
+              <div>• القاعدة: <span class="text-blue-700">(س، ص) ← (س + أ، ص + ب)</span></div>
+              <div>• يمين (+س) | يسار (−س) | أعلى (+ص) | أسفل (−ص)</div>
+              <div class="text-slate-600 font-medium">مثال: انسحاب (٢، ٣) وحدتين لليمين و١ لأسفل = (٤، ٢)</div>
+            </div>
+          </div>
+
+          <!-- الانعكاس -->
+          <div class="rounded-2xl border-2 border-amber-200 bg-amber-50/60 p-4 md:p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-8 h-8 rounded-xl bg-amber-500 text-nassr-navy flex items-center justify-center font-black text-sm">٢</span>
+              <h4 class="font-extrabold text-nassr-navy text-base">الانعكاس حول محور</h4>
+            </div>
+            <p class="text-xs md:text-sm text-slate-700 leading-relaxed mb-2">
+              تحويل هندسي يقلب الشكل حول مستقيم يسمى «محور الانعكاس» للحصول على صورة معكوسة كالمرآة.
+            </p>
+            <div class="bg-white rounded-xl p-3 border border-amber-200 text-xs md:text-sm font-bold text-nassr-navy space-y-1">
+              <div>• حول محور السينات (س): <span class="text-amber-700">(س، ص) ← (س، −ص)</span></div>
+              <div>• حول محور الصادات (ص): <span class="text-amber-700">(س، ص) ← (−س، ص)</span></div>
+              <div class="text-slate-600 font-medium">مثال: انعكاس (٣، ٤) حول محور السينات = (٣، −٤)</div>
+            </div>
+          </div>
+
+          <!-- الدوران -->
+          <div class="rounded-2xl border-2 border-purple-200 bg-purple-50/60 p-4 md:p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-8 h-8 rounded-xl bg-purple-700 text-white flex items-center justify-center font-black text-sm">٣</span>
+              <h4 class="font-extrabold text-nassr-navy text-base">الدوران حول نقطة الأصل</h4>
+            </div>
+            <p class="text-xs md:text-sm text-slate-700 leading-relaxed mb-2">
+              تدوير الشكل بزاوية محددة حول نقطة الأصل (٠، ٠) عكس عقارب الساعة:
+            </p>
+            <div class="bg-white rounded-xl p-3 border border-purple-200 text-xs md:text-sm font-bold text-nassr-navy space-y-1">
+              <div>• زاوية ٩٠°: <span class="text-purple-700">(س، ص) ← (−ص، س)</span></div>
+              <div>• زاوية ١٨٠°: <span class="text-purple-700">(س، ص) ← (−س، −ص)</span></div>
+              <div>• زاوية ٢٧٠°: <span class="text-purple-700">(س، ص) ← (ص، −س)</span></div>
+            </div>
+          </div>
+
+          <!-- نظرية فيثاغورس -->
+          <div class="rounded-2xl border-2 border-emerald-200 bg-emerald-50/60 p-4 md:p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-black text-sm">٤</span>
+              <h4 class="font-extrabold text-nassr-navy text-base">نظرية فيثاغورس</h4>
+            </div>
+            <p class="text-xs md:text-sm text-slate-700 leading-relaxed mb-2">
+              في أي مثلث قائم الزاوية، مربع طول الوتر (جـ) يساوي مجموع مربعي طولي الساقين (أ، ب).
+            </p>
+            <div class="bg-white rounded-xl p-3 border border-emerald-200 text-xs md:text-sm font-bold text-nassr-navy space-y-1">
+              <div>• القانون: <span class="text-emerald-700">جـ² = أ² + ب²</span></div>
+              <div>• لإيجاد الوتر: اجمع مربعي الساقين ثم خذ الجذر التربيعي.</div>
+              <div class="text-slate-600 font-medium">مثال: أ = ٣ ، ب = ٤ ← جـ² = ٩ + ١٦ = ٢٥ ← جـ = ٥</div>
+            </div>
+          </div>
+
+          <!-- النسبة -->
+          <div class="rounded-2xl border-2 border-cyan-200 bg-cyan-50/60 p-4 md:p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-8 h-8 rounded-xl bg-cyan-700 text-white flex items-center justify-center font-black text-sm">٥</span>
+              <h4 class="font-extrabold text-nassr-navy text-base">النسبة والمعدل والنسبة المئوية</h4>
+            </div>
+            <p class="text-xs md:text-sm text-slate-700 leading-relaxed mb-2">
+              النسبة هي مقارنة بين كميتين باستعمال القسمة، والنسبة المئوية مقارنة عدد بـ ١٠٠.
+            </p>
+            <div class="bg-white rounded-xl p-3 border border-cyan-200 text-xs md:text-sm font-bold text-nassr-navy space-y-1">
+              <div>• إيجاد النسبة: <span class="text-cyan-700">الجزء ÷ الكل</span> (ثم نبسط الكسر)</div>
+              <div>• إيجاد نسبة مئوية من عدد: حوّل النسبة لكسر عشري ثم اضرب.</div>
+              <div class="text-slate-600 font-medium">مثال: ٢٠٪ من ٥٠ = ٠٫٢ × ٥٠ = ١٠</div>
+            </div>
+          </div>
+
+          <!-- تقدير النسبة -->
+          <div class="rounded-2xl border-2 border-rose-200 bg-rose-50/60 p-4 md:p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-8 h-8 rounded-xl bg-rose-600 text-white flex items-center justify-center font-black text-sm">٦</span>
+              <h4 class="font-extrabold text-nassr-navy text-base">تقدير النسبة المئوية</h4>
+            </div>
+            <p class="text-xs md:text-sm text-slate-700 leading-relaxed mb-2">
+              نقرّب النسبة أو العدد إلى قيم متناغمة وسهلة الحساب ذهنياً (مثل ٢٥٪ = ربع، ٥٠٪ = نصف، ١٠٪ = عُشر).
+            </p>
+            <div class="bg-white rounded-xl p-3 border border-rose-200 text-xs md:text-sm font-bold text-nassr-navy space-y-1">
+              <div>• ١٠٪ (اقسم على ١٠) | ٢٥٪ (اقسم على ٤) | ٥٠٪ (اقسم على ٢)</div>
+              <div class="text-slate-600 font-medium">مثال: قدّر ٢٤٪ من ٤٠ ≈ ٢٥٪ من ٤٠ = ربع ٤٠ = ١٠</div>
+            </div>
+          </div>
+
+          <!-- المعادلات المئوية -->
+          <div class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/60 p-4 md:p-5 md:col-span-2">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-8 h-8 rounded-xl bg-indigo-700 text-white flex items-center justify-center font-black text-sm">٧</span>
+              <h4 class="font-extrabold text-nassr-navy text-base">المعادلات المئوية</h4>
+            </div>
+            <p class="text-xs md:text-sm text-slate-700 leading-relaxed mb-2">
+              هي صيغة مكافئة للتناسب المئوي يُعبَّر فيها عن النسبة المئوية بكسر عشري، وتُستخدم لإيجاد الجزء أو الكل أو النسبة المئوية.
+            </p>
+            <div class="bg-white rounded-xl p-3 border border-indigo-200 text-xs md:text-sm font-bold text-nassr-navy grid grid-cols-1 md:grid-cols-2 gap-2">
+              <div>• المعادلة الأساسية: <span class="text-indigo-700">الجزء = النسبة المئوية × الكل</span></div>
+              <div class="text-slate-600 font-medium">مثال: ما العدد الذي يساوي ٢٥٪ من ٦٠ ؟ ← جـ = ٠٫٢٥ × ٦٠ = ١٥</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ثالثاً: قائمة المهام (Checklist) -->
       <div class="print-card bg-white rounded-3xl shadow-md border border-slate-200 p-5 md:p-7">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 border-b border-slate-100 pb-3">
           <h3 class="text-lg md:text-xl font-extrabold text-nassr-navy flex items-center gap-2">
             <span class="w-3 h-7 bg-nassr-gold rounded-full inline-block"></span>
-            ثانياً: قائمة مهامي العلاجية
+            ثالثاً: قائمة مهامي العلاجية
           </h3>
-          <span id="checklist-progress-text" class="text-xs font-extrabold text-nassr-navy bg-nassr-gold/30 px-3 py-1 rounded-full">
-            الإنجاز: ٠٪
-          </span>
+          <span id="checklist-progress-text" class="text-xs font-extrabold text-nassr-navy bg-nassr-gold/30 px-3 py-1 rounded-full">الإنجاز: ٠٪</span>
         </div>
-
-        <!-- شريط التقدم -->
         <div class="w-full bg-slate-200 rounded-full h-3 mb-5 overflow-hidden">
           <div id="checklist-progress-bar" class="bg-nassr-navy h-3 rounded-full transition-all duration-300" style="width: 0%"></div>
         </div>
-
-        <div id="checklist-container" class="grid grid-cols-1 md:grid-cols-2 gap-3">
-          <!-- يتم التوليد عبر JavaScript -->
-        </div>
-        <p class="no-print text-xs text-slate-400 mt-3 font-medium">
-          * يتم حفظ تقدمك تلقائياً في هذا المتصفح عند تأشير المهام.
-        </p>
+        <div id="checklist-container" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        <p class="no-print text-xs text-slate-400 mt-3 font-medium">* يتم حفظ تقدمك تلقائياً في هذا المتصفح عند تأشير المهام.</p>
       </div>
 
-      <!-- القسم 3: أوراق العمل والتدريب التفاعلي -->
+      <!-- رابعاً: ورقة العمل والتدريب التفاعلي -->
       <div class="print-card bg-white rounded-3xl shadow-md border border-slate-200 p-5 md:p-7">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 border-b border-slate-100 pb-3">
           <div>
             <h3 class="text-lg md:text-xl font-extrabold text-nassr-navy flex items-center gap-2">
               <span class="w-3 h-7 bg-nassr-gold rounded-full inline-block"></span>
-              ثالثاً: ورقة العمل والتدريب التفاعلي
+              رابعاً: ورقة العمل والتدريب التفاعلي
             </h3>
-            <p id="quiz-subtitle" class="text-xs text-slate-500 mt-1 font-medium">
-              أجب عن الأسئلة التالية ثم اضغط على زر «تصحيح الإجابات» لمعرفة نتيجتك فوراً.
-            </p>
+            <p id="quiz-subtitle" class="text-xs text-slate-500 mt-1 font-medium"></p>
           </div>
-          <div id="quiz-score-badge" class="hidden bg-nassr-navy text-nassr-gold px-4 py-1.5 rounded-xl text-sm font-black">
-            الدرجة: ٠ / ٥
-          </div>
+          <div id="quiz-score-badge" class="hidden bg-nassr-navy text-nassr-gold px-4 py-1.5 rounded-xl text-sm font-black">الدرجة: ٠ / ٦</div>
         </div>
-
-        <div id="quiz-container" class="space-y-4">
-          <!-- يتم التوليد عبر JavaScript -->
-        </div>
-
+        <div id="quiz-container" class="space-y-4"></div>
         <div class="no-print mt-6 flex flex-wrap items-center gap-3">
-          <button onclick="gradeQuiz()"
-            class="bg-nassr-navy hover:bg-nassr-blue text-nassr-gold font-extrabold px-6 py-3 rounded-xl shadow-md transition active:scale-95">
-            تصحيح الإجابات وعرض النتيجة
-          </button>
-          <button onclick="resetQuiz()"
-            class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-5 py-3 rounded-xl transition">
-            إعادة المحاولة
-          </button>
+          <button onclick="gradeQuiz()" class="bg-nassr-navy hover:bg-nassr-blue text-nassr-gold font-extrabold px-6 py-3 rounded-xl shadow-md transition active:scale-95">تصحيح الإجابات وعرض النتيجة</button>
+          <button onclick="resetQuiz()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-5 py-3 rounded-xl transition">إعادة المحاولة</button>
         </div>
-
         <div id="quiz-feedback" class="hidden mt-5 p-4 rounded-2xl border-2 text-sm font-bold leading-relaxed"></div>
       </div>
 
-      <!-- تذييل التوقيعات عند الطباعة -->
       <div class="hidden print:grid grid-cols-3 gap-6 text-center mt-8 pt-6 border-t-2 border-dashed border-slate-300 text-sm">
-        <div>
-          <div class="font-extrabold text-nassr-navy mb-6">معلم المادة</div>
-          <div>أ. عبدالمحيي حجاج السلمي</div>
-        </div>
-        <div>
-          <div class="font-extrabold text-nassr-navy mb-6">توقيع ولي الأمر</div>
-          <div>...................................</div>
-        </div>
-        <div>
-          <div class="font-extrabold text-nassr-navy mb-6">المرشد الطلابي</div>
-          <div>...................................</div>
-        </div>
+        <div><div class="font-extrabold text-nassr-navy mb-6">معلم المادة</div><div>أ. عبد المحيي السلمي</div></div>
+        <div><div class="font-extrabold text-nassr-navy mb-6">توقيع ولي الأمر</div><div>...................................</div></div>
+        <div><div class="font-extrabold text-nassr-navy mb-6">المرشد الطلابي</div><div>...................................</div></div>
       </div>
-
     </section>
   </main>
 
-  <!-- تذييل الصفحة -->
   <footer class="no-print bg-nassr-dark text-white/80 text-xs text-center py-4 mt-8 border-t-2 border-nassr-gold">
-    <div class="max-w-6xl mx-auto px-4">
-      متوسطة عدي بن حاتم • الإدارة العامة للتعليم بجدة • قسم الرياضيات • إشراف أ. عبدالمحيي حجاج السلمي (١٤٤٧-١٤٤٨هـ)
-    </div>
+    <div class="max-w-6xl mx-auto px-4">متوسطة عدي بن حاتم • الإدارة العامة للتعليم بجدة • قسم الرياضيات • إشراف أ. عبد المحيي السلمي (١٤٤٧-١٤٤٨هـ)</div>
   </footer>
 
   <script>
-    // ==================== قاعدة بيانات الطلاب (28 طالباً) ====================
+    // قاعدة بيانات الطلاب الـ 28 (بدون أرقام الهوية)
     const STUDENTS = [
-      // ثاني ثالث (فصل 30)
-      { id: "tjza1427307713", name: "عبد العزيز عادل مصباح بيبي", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 0, level: "zero" },
-      { id: "1168127890", name: "محمد عبد الرحيم بن سعيد العمري", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 0, level: "zero" },
-      { id: "1161364300", name: "يوسف مديح بن عابد اليهيبي", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 3, level: "critical" },
-      { id: "2356386850", name: "احمد محمد احمد محمد", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 4, level: "critical" },
-      { id: "1161478860", name: "مراد فوزي بن عايض الحارثي", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 4, level: "critical" },
-      { id: "1163717729", name: "ساري محمد احمد براشي", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 5, level: "critical" },
-      { id: "1163368523", name: "عبد الله مسبل ابن محمد العمري", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 5, level: "critical" },
-      { id: "2372250742", name: "عبد الله مصطفى آدم محمد", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 6, level: "low" },
-      { id: "1162877284", name: "عبد الله مازن يحي باحسن", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 7, level: "low" },
-      { id: "1164652347", name: "كنان منصور ناعم الثقفي", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 7, level: "low" },
-      { id: "2342642200", name: "مصطفى طيفور مصطفى محمد", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 7, level: "low" },
-      { id: "2648961536", name: "معتز العربي محمد الصالح قنوني", classCode: "30", className: "ثاني ثالث (فصل 30)", score: 7, level: "low" },
+      // ثاني متوسط - ثاني ثالث
+      { id: "s1", name: "عبد العزيز عادل مصباح بيبي", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 0, level: "zero" },
+      { id: "s2", name: "محمد عبد الرحيم بن سعيد العمري", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 0, level: "zero" },
+      { id: "s3", name: "يوسف مديح بن عابد اليهيبي", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 3, level: "critical" },
+      { id: "s4", name: "احمد محمد احمد محمد", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 4, level: "critical" },
+      { id: "s5", name: "مراد فوزي بن عايض الحارثي", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 4, level: "critical" },
+      { id: "s6", name: "ساري محمد احمد براشي", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 5, level: "critical" },
+      { id: "s7", name: "عبد الله مسبل ابن محمد العمري", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 5, level: "critical" },
+      { id: "s8", name: "عبد الله مصطفى آدم محمد", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 6, level: "low" },
+      { id: "s9", name: "عبد الله مازن يحي باحسن", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 7, level: "low" },
+      { id: "s10", name: "كنان منصور ناعم الثقفي", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 7, level: "low" },
+      { id: "s11", name: "مصطفى طيفور مصطفى محمد", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 7, level: "low" },
+      { id: "s12", name: "معتز العربي محمد الصالح قنوني", classCode: "2-3", className: "ثاني متوسط - ثاني ثالث", score: 7, level: "low" },
 
-      // ثانية رابع (فصل 40)
-      { id: "1167034295", name: "عمر عبد الله عويض الشيخ", classCode: "40", className: "ثانية رابع (فصل 40)", score: 0, level: "zero" },
-      { id: "1165634203", name: "محمد منير صالح الثبيتي", classCode: "40", className: "ثانية رابع (فصل 40)", score: 6, level: "low" },
-      { id: "1165767672", name: "فارس ماجد علي خليل", classCode: "40", className: "ثانية رابع (فصل 40)", score: 7, level: "low" },
-      { id: "1166559342", name: "يزن هتان عبد الواحد الرابغي", classCode: "40", className: "ثانية رابع (فصل 40)", score: 8, level: "low" },
-      { id: "1166159770", name: "عمر احمد محمد السالمي", classCode: "40", className: "ثانية رابع (فصل 40)", score: 9, level: "low" },
+      // ثاني متوسط - ثاني رابع
+      { id: "s13", name: "عمر عبد الله عويض الشيخ", classCode: "2-4", className: "ثاني متوسط - ثاني رابع", score: 0, level: "zero" },
+      { id: "s14", name: "محمد منير صالح الثبيتي", classCode: "2-4", className: "ثاني متوسط - ثاني رابع", score: 6, level: "low" },
+      { id: "s15", name: "فارس ماجد علي خليل", classCode: "2-4", className: "ثاني متوسط - ثاني رابع", score: 7, level: "low" },
+      { id: "s16", name: "يزن هتان عبد الواحد الرابغي", classCode: "2-4", className: "ثاني متوسط - ثاني رابع", score: 8, level: "low" },
+      { id: "s17", name: "عمر احمد محمد السالمي", classCode: "2-4", className: "ثاني متوسط - ثاني رابع", score: 9, level: "low" },
 
-      // ثاني خامس (فصل 50)
-      { id: "1162945776", name: "جواد محمد علي القرني", classCode: "50", className: "ثاني خامس (فصل 50)", score: 0, level: "zero" },
-      { id: "2363719358", name: "علي عبد الرحمن محمد سعيفان", classCode: "50", className: "ثاني خامس (فصل 50)", score: 0, level: "zero" },
-      { id: "9683759295", name: "البراء محمد علي احمد", classCode: "50", className: "ثاني خامس (فصل 50)", score: 5, level: "critical" },
-      { id: "1163784802", name: "مشاري محمد عوضه ال عبود", classCode: "50", className: "ثاني خامس (فصل 50)", score: 6, level: "low" },
-      { id: "1165270768", name: "بدر سلطان مبارك العنزي", classCode: "50", className: "ثاني خامس (فصل 50)", score: 7, level: "low" },
-      { id: "1165492008", name: "زياد مطرب بن جعيثن الشمري", classCode: "50", className: "ثاني خامس (فصل 50)", score: 7, level: "low" },
-      { id: "1165897610", name: "عبد الرحمن سعيد بن ساعد الفايدي", classCode: "50", className: "ثاني خامس (فصل 50)", score: 7, level: "low" },
-      { id: "1164370452", name: "ريان وائل عائض المالكي", classCode: "50", className: "ثاني خامس (فصل 50)", score: 8, level: "low" },
-      { id: "1165509496", name: "عبد العزيز بندر حمادي الحربي", classCode: "50", className: "ثاني خامس (فصل 50)", score: 8, level: "low" },
-      { id: "1167447638", name: "فيصل شريف محمد عطيه", classCode: "50", className: "ثاني خامس (فصل 50)", score: 8, level: "low" },
-      { id: "1164505701", name: "مشاري عايد فهيد المطيري", classCode: "50", className: "ثاني خامس (فصل 50)", score: 8, level: "low" }
+      // ثاني متوسط - ثاني خامس
+      { id: "s18", name: "جواد محمد علي القرني", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 0, level: "zero" },
+      { id: "s19", name: "علي عبد الرحمن محمد سعيفان", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 0, level: "zero" },
+      { id: "s20", name: "البراء محمد علي احمد", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 5, level: "critical" },
+      { id: "s21", name: "مشاري محمد عوضه ال عبود", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 6, level: "low" },
+      { id: "s22", name: "بدر سلطان مبارك العنزي", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 7, level: "low" },
+      { id: "s23", name: "زياد مطرب بن جعيثن الشمري", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 7, level: "low" },
+      { id: "s24", name: "عبد الرحمن سعيد بن ساعد الفايدي", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 7, level: "low" },
+      { id: "s25", name: "ريان وائل عائض المالكي", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 8, level: "low" },
+      { id: "s26", name: "عبد العزيز بندر حمادي الحربي", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 8, level: "low" },
+      { id: "s27", name: "فيصل شريف محمد عطيه", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 8, level: "low" },
+      { id: "s28", name: "مشاري عايد فهيد المطيري", classCode: "2-5", className: "ثاني متوسط - ثاني خامس", score: 8, level: "low" }
     ];
 
-    // ==================== بيانات الخطط والأسئلة حسب المستوى ====================
     const LEVEL_DATA = {
       zero: {
         label: "صفر / غياب عن الاختبار",
         badgeClass: "bg-red-600 text-white",
-        encouragement: "نثق بقدرتك على التعويض وتحقيق درجة مميزة! عدم حضور الاختبار لا يعني نهاية الطريق؛ اتبع الخطة التالية بدقة واستعد لإعادة الاختبار.",
+        encouragement: "نثق بقدرتك على التعويض وتحقيق درجة مميزة! راجع بطاقات الدروس السبعة (الهندسة والنسبة المئوية) أدناه واستعد لإعادة الاختبار.",
         plan: [
-          {
-            week: "الأسبوع الأول",
-            skills: "مراجعة المفاهيم الأساسية (الأعداد النسبية، الكسور، المعادلات البسيطة)",
-            action: "حضور حصة المراجعة مع المعلم + التواصل مع المرشد الطلابي + حل ورقة العمل الأساسية أدناه",
-            date: "خلال ٥ أيام"
-          },
-          {
-            week: "الأسبوع الثاني",
-            skills: "التدريب على نموذج اختبار الفترة الثانية كاملة (خطوات الحل الكتابي)",
-            action: "حل التدريب التفاعلي والحصول على ٨٠٪ فأكثر + مراجعة ولي الأمر للخطة",
-            date: "إعادة الاختبار"
-          }
+          { week: "الأسبوع الأول", skills: "الانسحاب والانعكاس والدوران + نظرية فيثاغورس", action: "مراجعة ملخص القوانين أدناه + حل أمثلة الكتاب المحلولة + التواصل مع المعلم", date: "خلال ٥ أيام" },
+          { week: "الأسبوع الثاني", skills: "النسبة وتقدير النسبة المئوية والمعادلات المئوية", action: "حل التدريب التفاعلي والحصول على ٨٠٪ فأكثر + مراجعة ولي الأمر للخطة", date: "إعادة الاختبار" }
         ],
-        quizSubtitle: "أسئلة تأسيسية بسيطة للتهيئة قبل إعادة اختبار الفترة الثانية:",
+        quizSubtitle: "أسئلة تأسيسية شاملة في التحويلات الهندسية، فيثاغورس، والنسبة المئوية:",
         questions: [
-          {
-            q: "ما ناتج: (−٣) + (+٧) ؟",
-            options: ["−٤", "٤", "١٠", "−١٠"],
-            answer: 1,
-            hint: "عند جمع عددين مختلفين في الإشارة نطرح ونأخذ إشارة الأكبر."
-          },
-          {
-            q: "ما قيمة المتغير س في المعادلة: س + ٥ = ١٢ ؟",
-            options: ["٥", "٧", "١٧", "٦"],
-            answer: 1,
-            hint: "اطرح ٥ من الطرفين: س = ١٢ − ٥."
-          },
-          {
-            q: 'ما أبسط صورة للكسر <span class="frac"><span class="num">٤</span><span class="den">٨</span></span> ؟',
-            options: [
-              '<span class="frac"><span class="num">١</span><span class="den">٤</span></span>',
-              '<span class="frac"><span class="num">٢</span><span class="den">٤</span></span>',
-              '<span class="frac"><span class="num">١</span><span class="den">٢</span></span>',
-              '<span class="frac"><span class="num">١</span><span class="den">٣</span></span>'
-            ],
-            answer: 2,
-            hint: "اقسم البسط والمقام على القاسم المشترك الأكبر (٤)."
-          },
-          {
-            q: "ما ناتج: ٦ × (−٢) ؟",
-            options: ["١٢", "−١٢", "−٨", "٤"],
-            answer: 1,
-            hint: "موجب × سالب = سالب."
-          },
-          {
-            q: "أيّ مما يلي يمثّل نسبةً مئوية تساوي <span class='frac'><span class='num'>١</span><span class='den'>٢</span></span> ؟",
-            options: ["٢٥٪", "٥٠٪", "٧٥٪", "٢٠٪"],
-            answer: 1,
-            hint: "النصف يساوي ٥٠٪."
-          }
+          { q: "ما صورة النقطة (٢، ٣) بانسحاب قدره وحدتان إلى اليمين؟", options: ["(٤، ٣)", "(٠، ٣)", "(٢، ٥)", "(٢، ١)"], answer: 0, hint: "الانسحاب لليمين يعني نضيف (+٢) إلى الإحداثي السيني (س)." },
+          { q: "ما صورة النقطة (٣، ٥) بالانعكاس حول محور السينات؟", options: ["(−٣، ٥)", "(٣، −٥)", "(−٣، −٥)", "(٥، ٣)"], answer: 1, hint: "في الانعكاس حول محور السينات نغيّر إشارة (ص) فقط." },
+          { q: "في مثلث قائم الزاوية طول ساقيه ٣ سم و ٤ سم، ما طول الوتر (جـ)؟", options: ["٧ سم", "٥ سم", "٦ سم", "١٢ سم"], answer: 1, hint: "جـ² = ٣² + ٤² = ٩ + ١٦ = ٢٥، وجذر ٢٥ هو ٥." },
+          { q: "ما قيمة ١٠٪ من العدد ٨٠؟", options: ["٨", "٨٠", "١٠", "١٦"], answer: 0, hint: "لإيجاد ١٠٪ نقسم العدد على ١٠: ٨٠ ÷ ١٠ = ٨." },
+          { q: "ما أفضل تقدير لـ ٢٤٪ من العدد ٤٠؟", options: ["٥", "١٠", "٢٠", "٣٠"], answer: 1, hint: "قرّب ٢٤٪ إلى ٢٥٪ (ربع)، وربع ٤٠ يساوي ١٠." },
+          { q: "باستعمال المعادلة المئوية: ما العدد الذي يساوي ٥٠٪ من ٣٦؟", options: ["١٢", "١٦", "١٨", "٢٠"], answer: 2, hint: "٥٠٪ من ٣٦ = نصف ٣٦ = ١٨." }
         ]
       },
       critical: {
         label: "ضعف شديد (يحتاج تدريب مكثف)",
         badgeClass: "bg-orange-600 text-white",
-        encouragement: "بخطوات بسيطة ومنظمة يمكنك مضاعفة درجتك في وقت قصير! ركّز على المهارات الأساسية في هذا الأسبوع، ونحن معك لدعمك خطوة بخطوة.",
+        encouragement: "بخطوات بسيطة ومنظمة يمكنك مضاعفة درجتك! ركّز على قوانين الهندسة والنسبة وتقديرها والمعادلات المئوية ونحن معك لدعمك.",
         plan: [
-          {
-            week: "الأسبوع الأول",
-            skills: "العمليات على الأعداد الصحيحة والنسبية، وتبسيط الكسور",
-            action: "تدريب فردي مركز (١٠ دقائق يومياً) + حل ورقة العمل الأساسية + متابعة دفتر الرياضيات",
-            date: "نهاية الأسبوع ١"
-          },
-          {
-            week: "الأسبوع الثاني",
-            skills: "حل معادلات ذات خطوة واحدة وخطوتين + قراءة المسائل اللفظية",
-            action: "أداء التدريب التفاعلي حتى الإتقان + مراجعة الأخطاء الشائعة مع المعلم",
-            date: "تقييم تحسيني"
-          }
+          { week: "الأسبوع الأول", skills: "قواعد الانسحاب والانعكاس والدوران وحساب الوتر في فيثاغورس", action: "تدريب فردي مركز (١٠ دقائق يومياً) + رسم نقطتين وصورتيهما في الدفتر", date: "نهاية الأسبوع ١" },
+          { week: "الأسبوع الثاني", skills: "النسبة المئوية، تقدير النسبة، وحل المعادلات المئوية البسيطة", action: "أداء التدريب التفاعلي حتى الإتقان + مراجعة الأخطاء الشائعة مع المعلم", date: "تقييم تحسيني" }
         ],
-        quizSubtitle: "أسئلة أساسية مركّزة لتقوية المهارات الجبرية والحسابية:",
+        quizSubtitle: "أسئلة أساسية مركّزة لتقوية مهارات الهندسة والنسبة المئوية:",
         questions: [
-          {
-            q: "ما قيمة المتغير س في المعادلة: ٢س = ١٨ ؟",
-            options: ["١٦", "٩", "٣٦", "٨"],
-            answer: 1,
-            hint: "اقسم الطرفين على ٢."
-          },
-          {
-            q: "ما ناتج: (−٥) − (−٢) ؟",
-            options: ["−٧", "−٣", "٣", "٧"],
-            answer: 1,
-            hint: "تتحول (−٢) إلى (+٢) فيصبح السؤال: −٥ + ٢."
-          },
-          {
-            q: 'ما ناتج جمع الكسرين: <span class="frac"><span class="num">٢</span><span class="den">٥</span></span> + <span class="frac"><span class="num">١</span><span class="den">٥</span></span> ؟',
-            options: [
-              '<span class="frac"><span class="num">٣</span><span class="den">١٠</span></span>',
-              '<span class="frac"><span class="num">٣</span><span class="den">٥</span></span>',
-              '<span class="frac"><span class="num">٢</span><span class="den">٥</span></span>',
-              '<span class="frac"><span class="num">١</span><span class="den">٥</span></span>'
-            ],
-            answer: 1,
-            hint: "المقامات متشابهة، اجمع البسطين فقط وأبقِ المقام ٥."
-          },
-          {
-            q: "ما قيمة المقدار: ٣س + ١ عندما س = ٤ ؟",
-            options: ["٨", "١٢", "١٣", "١٥"],
-            answer: 2,
-            hint: "عوّض عن س بالعدد ٤: (٣ × ٤) + ١."
-          },
-          {
-            q: "أيّ الأعداد التالية يمثّل حلاً للمعادلة: ص − ٤ = ١٠ ؟",
-            options: ["٦", "١٤", "٤٠", "−٦"],
-            answer: 1,
-            hint: "أضف ٤ للطرفين: ص = ١٠ + ٤."
-          }
+          { q: "ما صورة النقطة (٤، −١) بالانعكاس حول محور الصادات؟", options: ["(−٤، −١)", "(٤، ١)", "(−٤، ١)", "(−١، ٤)"], answer: 0, hint: "في الانعكاس حول محور الصادات نغيّر إشارة (س) فقط." },
+          { q: "ما صورة النقطة (٢، ٥) بالدوران بزاوية ٩٠° عكس عقارب الساعة حول نقطة الأصل؟", options: ["(−٥، ٢)", "(٥، −٢)", "(−٢، −٥)", "(٢، −٥)"], answer: 0, hint: "قاعدة الدوران ٩٠°: (س، ص) ← (−ص، س)." },
+          { q: "في مثلث قائم الزاوية، إذا كان أ = ٦ سم و ب = ٨ سم، فما طول الوتر جـ؟", options: ["١٤ سم", "١٠ سم", "١٢ سم", "٩ سم"], answer: 1, hint: "جـ² = ٦² + ٨² = ٣٦ + ٦٤ = ١٠٠، وجذر ١٠٠ هو ١٠." },
+          { q: "ما قيمة ٢٠٪ من العدد ٥٠؟", options: ["٥", "١٠", "١٥", "٢٠"], answer: 1, hint: "٠٫٢ × ٥٠ = ١٠." },
+          { q: "قدّر ٤٩٪ من العدد ٣٢:", options: ["٨", "١٢", "١٦", "٢٤"], answer: 2, hint: "قرّب ٤٩٪ إلى ٥٠٪ (نصف)، ونصف ٣٢ هو ١٦." },
+          { q: "اكتب المعادلة المئوية وحلها: ما العدد الذي يساوي ٢٥٪ من ٦٠؟", options: ["١٢", "١٥", "٢٠", "٣٠"], answer: 1, hint: "جـ = ٠٫٢٥ × ٦٠ = ١٥." }
         ]
       },
       low: {
         label: "دون المتوسط (تحسين ودعم)",
         badgeClass: "bg-amber-500 text-nassr-navy",
-        encouragement: "مستواك قريب جداً من الإتقان والتفوق! تدريبك على مهارات الحل الكتابي والأسئلة التطبيقية سينقلك بسرعة إلى درجات التميز بإذن الله.",
+        encouragement: "مستواك قريب جداً من الإتقان والتفوق! إتقانك للتحويلات الهندسية وفيثاغورس والنسبة والمعادلات المئوية سينقلك لدرجات التميز بإذن الله.",
         plan: [
-          {
-            week: "الأسبوع الأول",
-            skills: "حل معادلات ذات خطوتين، والتناسب، وتطبيقات النسبة المئوية",
-            action: "مراجعة أخطاء اختبار الفترة الثانية + حل ورقة العمل التطبيقية أدناه",
-            date: "نهاية الأسبوع ١"
-          },
-          {
-            week: "الأسبوع الثاني",
-            skills: "المسائل اللفظية والتدريب على استراتيجيات التحقق من صحة الحل",
-            action: "أداء اختبار قصير (٣ أسئلة) + مراجعة التمارين الإثرائية لتثبيت الإتقان",
-            date: "تقييم دوري"
-          }
+          { week: "الأسبوع الأول", skills: "إتقان التحويلات الهندسية (انسحاب، انعكاس، دوران) وفيثاغورس", action: "حل ورقة العمل التطبيقية أدناه", date: "نهاية الأسبوع ١" },
+          { week: "الأسبوع الثاني", skills: "تطبيقات تقدير النسبة المئوية وحل المعادلات المئوية", action: "أداء اختبار قصير + مراجعة التمارين الإثرائية لتثبيت الإتقان", date: "تقييم دوري" }
         ],
-        quizSubtitle: "أسئلة تطبيقية لرفع مستواك إلى درجة الإتقان والتفوق:",
+        quizSubtitle: "أسئلة تطبيقية شاملة لرفع مستواك إلى درجة الإتقان:",
         questions: [
-          {
-            q: "حل المعادلة التالية: ٣س + ٢ = ١٧",
-            options: ["س = ٥", "س = ٦", "س = ١٥", "س = ٤"],
-            answer: 0,
-            hint: "اطرح ٢ أولاً (٣س = ١٥) ثم اقسم على ٣."
-          },
-          {
-            q: 'إذا كان <span class="frac"><span class="num">٢</span><span class="den">٣</span></span> = <span class="frac"><span class="num">س</span><span class="den">١٢</span></span> فما قيمة س ؟',
-            options: ["٦", "٨", "٩", "٤"],
-            answer: 1,
-            hint: "ضربنا المقام ٣ في ٤ ليصبح ١٢، إذن نضرب البسط ٢ في ٤."
-          },
-          {
-            q: "ما قيمة ٢٠٪ من العدد ٥٠ ؟",
-            options: ["٥", "١٠", "١٥", "٢٠"],
-            answer: 1,
-            hint: "٢٠٪ تعني خمس العدد أو (٠٫٢ × ٥٠)."
-          },
-          {
-            q: "ما ناتج: (−٤)² ؟",
-            options: ["−٨", "٨", "−١٦", "١٦"],
-            answer: 3,
-            hint: "(−٤) × (−٤) = موجب ١٦."
-          },
-          {
-            q: "مستطيل طوله ٧ سم وعرضه ٤ سم، ما محيطه؟",
-            options: ["١١ سم", "٢٢ سم", "٢٨ سم", "١٤ سم"],
-            answer: 1,
-            hint: "محيط المستطيل = ٢ × (الطول + العرض)."
-          }
+          { q: "ما صورة النقطة (−٢، ٣) بانسحاب ٤ وحدات لليمين و ٣ وحدات لأسفل؟", options: ["(٢، ٠)", "(−٦، ٦)", "(٢، ٦)", "(−٦، ٠)"], answer: 0, hint: "(−٢ + ٤، ٣ − ٣) = (٢، ٠)." },
+          { q: "ما صورة النقطة (٤، −٣) بالدوران بزاوية ٢٧٠° عكس عقارب الساعة حول الأصل؟", options: ["(−٣، −٤)", "(٣، ٤)", "(−٤، ٣)", "(٣، −٤)"], answer: 0, hint: "قاعدة الدوران ٢٧٠°: (س، ص) ← (ص، −س)." },
+          { q: "مثلث قائم الزاوية طول وتره ١٣ سم وطول أحد ساقيه ٥ سم، فما طول الساق الأخرى؟", options: ["٨ سم", "١٢ سم", "١٠ سم", "١٤ سم"], answer: 1, hint: "ب² = ١٣² − ٥² = ١٦٩ − ٢٥ = ١٤٤، وجذر ١٤٤ هو ١٢." },
+          { q: "ما النسبة المئوية للعدد ١٢ من ٦٠؟", options: ["١٥٪", "٢٠٪", "٢٥٪", "٣٠٪"], answer: 1, hint: "اقسم الجزء على الكل: ١٢ ÷ ٦٠ = ٠٫٢ = ٢٠٪." },
+          { q: "قدّر ١٩٪ من العدد ٣٩:", options: ["٤", "٨", "١٢", "١٦"], answer: 1, hint: "قرّب ١٩٪ إلى ٢٠٪ و ٣٩ إلى ٤٠؛ ٢٠٪ من ٤٠ = ٨." },
+          { q: "حل المعادلة المئوية: ١٨ يساوي ٣٠٪ من أي عدد؟", options: ["٤٥", "٥٤", "٦٠", "٧٠"], answer: 2, hint: "١٨ = ٠٫٣ × ك ← ك = ١٨ ÷ ٠٫٣ = ٦٠." }
         ]
       }
     };
 
-    // خريطة المهام الثابتة
     const CHECKLIST_ITEMS = [
-      { id: "task-review", title: "مراجعة الدرس وفهم الأخطاء السابقة", desc: "اقرأ الأمثلة المحلولة في الكتاب والدفتر." },
-      { id: "task-worksheet", title: "حل ورقة العمل المخصصة", desc: "اكتب خطوات الحل كاملة في ورقة خارجية." },
-      { id: "task-quiz", title: "أداء التدريب التفاعلي والحصول على ٨٠٪ فأكثر", desc: "أعد المحاولة حتى تتقن جميع الأسئلة." },
+      { id: "task-review", title: "مراجعة ملخص القوانين السبعة أعلاه", desc: "اقرأ بطاقات الهندسة والنسبة وتقديرها والمعادلات المئوية." },
+      { id: "task-worksheet", title: "حل أمثلة تطبيقية في الدفتر", desc: "طبّق مثالاً على التحويلات الهندسية ومثالاً على المعادلة المئوية." },
+      { id: "task-quiz", title: "أداء التدريب التفاعلي والحصول على ٨٠٪ فأكثر", desc: "أعد المحاولة حتى تتقن جميع الأسئلة الستة." },
       { id: "task-retest", title: "الاستعداد التام لإعادة التقييم / الاختبار", desc: "إحضار الورقة والتوقيع عليها من ولي الأمر." }
     ];
 
-    // الحالة الحالية
     let currentStudent = null;
     let currentLevelKey = "low";
 
-    // تحويل الأرقام الإنجليزية إلى مشرقية للعرض
     function toArabicDigits(num) {
       const map = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
       return String(num).replace(/\d/g, d => map[d]);
     }
 
-    // تعبئة قائمة الطلاب عند اختيار الفصل
     function populateStudentsByClass() {
       const cls = document.getElementById("select-class").value;
       const studentSelect = document.getElementById("select-student");
       studentSelect.innerHTML = "";
-
       if (!cls) {
         studentSelect.disabled = true;
         studentSelect.innerHTML = '<option value="">-- اختر الفصل أولاً --</option>';
         return;
       }
-
       const list = STUDENTS.filter(s => s.classCode === cls);
       studentSelect.disabled = false;
       studentSelect.innerHTML = '<option value="">-- اختر اسم الطالب --</option>';
@@ -661,229 +515,147 @@
       });
     }
 
-    // تسجيل الدخول برقم الهوية
-    function loginById() {
-      const val = document.getElementById("input-id").value.trim().replace(/^\$/, "");
-      const err = document.getElementById("login-error");
-      const found = STUDENTS.find(s => s.id.toLowerCase() === val.toLowerCase());
-
-      if (!found) {
-        err.classList.remove("hidden");
-        return;
-      }
-      err.classList.add("hidden");
-      openStudentView(found);
-    }
-
-    // تسجيل الدخول عبر القوائم المنسدلة
     function loginBySelect() {
       const id = document.getElementById("select-student").value;
       if (!id) {
-        showToast("يرجى اختيار الفصل واسم الطالب أولاً");
+        showToast("الرجاء اختيار الفصل ثم اسم الطالب أولاً");
         return;
       }
-      const found = STUDENTS.find(s => s.id === id);
-      if (found) openStudentView(found);
+      const student = STUDENTS.find(s => s.id === id);
+      if (student) renderStudentDashboard(student);
     }
 
-    // عرض صفحة طالب محدد
-    function openStudentView(student) {
+    function openLevelView(levelKey) {
+      currentStudent = null;
+      currentLevelKey = levelKey;
+      const data = LEVEL_DATA[levelKey];
+      document.getElementById("level-badge").textContent = data.label;
+      document.getElementById("level-badge").className = `badge-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold mb-3 ${data.badgeClass}`;
+      document.getElementById("student-name").textContent = `الخطة العامة: ${data.label}`;
+      document.getElementById("student-meta").textContent = "نموذج عام لجميع الفصول";
+      document.getElementById("student-score").textContent = levelKey === "zero" ? "٠" : (levelKey === "critical" ? "١-٥" : "٦-٩");
+      document.getElementById("student-encouragement").textContent = data.encouragement;
+      renderPlanAndTools(data, `level_${levelKey}`);
+      showDashboard();
+    }
+
+    function renderStudentDashboard(student) {
       currentStudent = student;
       currentLevelKey = student.level;
-      renderDashboard({
-        name: student.name,
-        meta: `${student.className} • رقم الهوية: ${student.id}`,
-        scoreText: toArabicDigits(student.score),
-        levelKey: student.level,
-        storageKey: `math_plan_checks_${student.id}`,
-        showCopyBtn: true
-      });
-    }
-
-    // عرض خطة عامة حسب المستوى
-    function openLevelView(levelKey) {
-      const normalized = (levelKey === "mid" || levelKey === "high") ? "low" : levelKey;
-      const lvl = LEVEL_DATA[normalized] ? normalized : "low";
-      currentStudent = null;
-      currentLevelKey = lvl;
-
-      renderDashboard({
-        name: `خطة علاجية عامة — ${LEVEL_DATA[lvl].label}`,
-        meta: "الصف الثاني المتوسط • مادة الرياضيات • الفترة الثانية",
-        scoreText: lvl === "zero" ? "٠" : (lvl === "critical" ? "١-٥" : "٦-٩"),
-        levelKey: lvl,
-        storageKey: `math_plan_checks_level_${lvl}`,
-        showCopyBtn: true
-      });
-    }
-
-    // بناء واجهة لوحة التحكم
-    function renderDashboard({ name, meta, scoreText, levelKey, storageKey, showCopyBtn }) {
-      const data = LEVEL_DATA[levelKey];
-
-      document.getElementById("login-view").classList.add("hidden");
-      document.getElementById("dashboard-view").classList.remove("hidden");
-
-      document.getElementById("student-name").textContent = name;
-      document.getElementById("student-meta").textContent = meta;
-      document.getElementById("student-score").textContent = scoreText;
-
-      const badge = document.getElementById("level-badge");
-      badge.textContent = data.label;
-      badge.className = `badge-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold mb-3 ${data.badgeClass}`;
-
+      const data = LEVEL_DATA[student.level];
+      document.getElementById("level-badge").textContent = data.label;
+      document.getElementById("level-badge").className = `badge-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold mb-3 ${data.badgeClass}`;
+      document.getElementById("student-name").textContent = student.name;
+      document.getElementById("student-meta").textContent = student.className;
+      document.getElementById("student-score").textContent = toArabicDigits(student.score);
       document.getElementById("student-encouragement").textContent = data.encouragement;
-      document.getElementById("quiz-subtitle").textContent = data.quizSubtitle;
-      document.getElementById("btn-copy-link").style.display = showCopyBtn ? "inline-flex" : "none";
-
-      // تعبئة جدول الخطة
-      const tbody = document.getElementById("plan-table-body");
-      tbody.innerHTML = "";
-      data.plan.forEach((row, idx) => {
-        const tr = document.createElement("tr");
-        tr.className = idx % 2 === 0 ? "bg-white" : "bg-slate-50";
-        tr.innerHTML = `
-          <td class="p-3.5 font-extrabold text-nassr-navy whitespace-nowrap">${row.week}</td>
-          <td class="p-3.5 text-slate-700 leading-relaxed">${row.skills}</td>
-          <td class="p-3.5 text-slate-700 leading-relaxed font-medium">${row.action}</td>
-          <td class="p-3.5 text-center">
-            <span class="inline-block bg-nassr-gold/25 text-nassr-navy font-bold text-xs px-3 py-1 rounded-lg whitespace-nowrap">${row.date}</span>
-          </td>
-        `;
-        tbody.appendChild(tr);
-      });
-
-      // تعبئة قائمة المهام مع استرجاع localStorage
-      renderChecklist(storageKey);
-
-      // تعبئة الأسئلة التفاعلية
-      renderQuiz(data.questions);
-
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      renderPlanAndTools(data, `student_${student.id}`);
+      showDashboard();
     }
 
-    // بناء قائمة المهام
-    function renderChecklist(storageKey) {
-      let saved = {};
-      try {
-        saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
-      } catch (e) {
-        saved = {};
-      }
+    function renderPlanAndTools(data, storageKey) {
+      const tbody = document.getElementById("plan-table-body");
+      tbody.innerHTML = data.plan.map(row => `
+        <tr class="hover:bg-slate-50">
+          <td class="p-3 font-bold text-nassr-navy">${row.week}</td>
+          <td class="p-3 text-slate-700">${row.skills}</td>
+          <td class="p-3 text-slate-700">${row.action}</td>
+          <td class="p-3 text-center font-bold text-nassr-navy">${row.date}</td>
+        </tr>
+      `).join("");
 
+      const saved = JSON.parse(localStorage.getItem(storageKey) || "[]");
       const container = document.getElementById("checklist-container");
       container.innerHTML = "";
-
       CHECKLIST_ITEMS.forEach(item => {
-        const isChecked = !!saved[item.id];
+        const checked = saved.includes(item.id);
         const label = document.createElement("label");
-        label.className = `flex items-start gap-3 p-4 rounded-2xl border-2 cursor-pointer transition ${
-          isChecked ? "border-nassr-navy bg-nassr-navy/5" : "border-slate-200 bg-white hover:border-nassr-gold"
-        }`;
+        label.className = `flex items-start gap-3 p-4 rounded-2xl border-2 cursor-pointer transition ${checked ? 'bg-emerald-50 border-emerald-400' : 'bg-slate-50 border-slate-200 hover:border-nassr-navy'}`;
         label.innerHTML = `
-          <input type="checkbox" data-task="${item.id}" ${isChecked ? "checked" : ""}
-            class="mt-1 w-5 h-5 rounded accent-nassr-navy shrink-0 cursor-pointer">
+          <input type="checkbox" ${checked ? "checked" : ""} class="w-5 h-5 mt-0.5 rounded accent-nassr-navy">
           <div>
-            <div class="font-extrabold text-sm text-nassr-navy ${isChecked ? "line-through opacity-75" : ""}">${item.title}</div>
+            <div class="font-bold text-sm ${checked ? 'text-emerald-900 line-through' : 'text-nassr-navy'}">${item.title}</div>
             <div class="text-xs text-slate-500 mt-0.5">${item.desc}</div>
           </div>
         `;
-        const checkbox = label.querySelector("input");
-        checkbox.addEventListener("change", () => {
-          saved[item.id] = checkbox.checked;
-          try {
-            localStorage.setItem(storageKey, JSON.stringify(saved));
-          } catch (e) {}
-          renderChecklist(storageKey);
+        const cb = label.querySelector("input");
+        cb.addEventListener("change", () => {
+          let cur = JSON.parse(localStorage.getItem(storageKey) || "[]");
+          if (cb.checked) {
+            if (!cur.includes(item.id)) cur.push(item.id);
+            label.className = "flex items-start gap-3 p-4 rounded-2xl border-2 cursor-pointer transition bg-emerald-50 border-emerald-400";
+          } else {
+            cur = cur.filter(x => x !== item.id);
+            label.className = "flex items-start gap-3 p-4 rounded-2xl border-2 cursor-pointer transition bg-slate-50 border-slate-200 hover:border-nassr-navy";
+          }
+          localStorage.setItem(storageKey, JSON.stringify(cur));
+          updateChecklistProgress(cur.length);
         });
         container.appendChild(label);
       });
+      updateChecklistProgress(saved.length);
 
-      updateChecklistProgress(saved);
+      document.getElementById("quiz-subtitle").textContent = data.quizSubtitle;
+      renderQuiz(data.questions);
     }
 
-    function updateChecklistProgress(saved) {
-      const done = CHECKLIST_ITEMS.filter(i => saved[i.id]).length;
-      const pct = Math.round((done / CHECKLIST_ITEMS.length) * 100);
-      document.getElementById("checklist-progress-bar").style.width = `${pct}%`;
+    function updateChecklistProgress(doneCount) {
+      const pct = Math.round((doneCount / CHECKLIST_ITEMS.length) * 100);
       document.getElementById("checklist-progress-text").textContent = `الإنجاز: ${toArabicDigits(pct)}٪`;
+      document.getElementById("checklist-progress-bar").style.width = `${pct}%`;
     }
 
-    // بناء ورقة العمل التفاعلية
     function renderQuiz(questions) {
-      const container = document.getElementById("quiz-container");
-      container.innerHTML = "";
+      const qBox = document.getElementById("quiz-container");
+      qBox.innerHTML = "";
       document.getElementById("quiz-score-badge").classList.add("hidden");
       document.getElementById("quiz-feedback").classList.add("hidden");
-
-      questions.forEach((qObj, qIdx) => {
+      questions.forEach((q, idx) => {
         const card = document.createElement("div");
-        card.id = `q-card-${qIdx}`;
-        card.className = "p-4 md:p-5 rounded-2xl border-2 border-slate-200 bg-slate-50/60 transition";
-
-        let optionsHtml = "";
-        qObj.options.forEach((opt, oIdx) => {
-          optionsHtml += `
-            <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 bg-white hover:border-nassr-navy cursor-pointer transition">
-              <input type="radio" name="q-${qIdx}" value="${oIdx}" class="w-4 h-4 accent-nassr-navy">
-              <span class="text-sm font-bold text-slate-800">${opt}</span>
-            </label>
-          `;
-        });
-
+        card.className = "p-4 md:p-5 rounded-2xl border border-slate-200 bg-slate-50";
         card.innerHTML = `
-          <div class="font-extrabold text-sm md:text-base text-nassr-navy mb-3 leading-relaxed">
-            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-nassr-navy text-nassr-gold text-xs font-black ml-2">${toArabicDigits(qIdx + 1)}</span>
-            ${qObj.q}
-          </div>
+          <div class="font-bold text-nassr-navy mb-3 text-sm md:text-base">س${toArabicDigits(idx + 1)}: ${q.q}</div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            ${optionsHtml}
+            ${q.options.map((opt, oi) => `
+              <label class="flex items-center gap-2.5 p-3 rounded-xl border-2 border-slate-200 bg-white cursor-pointer hover:border-nassr-navy transition text-sm font-medium">
+                <input type="radio" name="q_${idx}" value="${oi}" class="w-4 h-4 accent-nassr-navy">
+                <span>${opt}</span>
+              </label>
+            `).join("")}
           </div>
-          <div id="q-hint-${qIdx}" class="hidden mt-3 text-xs font-bold px-3 py-2 rounded-lg"></div>
+          <div id="hint_${idx}" class="hidden mt-2.5 text-xs font-bold p-2.5 rounded-lg"></div>
         `;
-        container.appendChild(card);
+        qBox.appendChild(card);
       });
     }
 
-    // تصحيح الأسئلة التفاعلية
     function gradeQuiz() {
       const questions = LEVEL_DATA[currentLevelKey].questions;
       let score = 0;
-
-      questions.forEach((qObj, qIdx) => {
-        const selected = document.querySelector(`input[name="q-${qIdx}"]:checked`);
-        const card = document.getElementById(`q-card-${qIdx}`);
-        const hintEl = document.getElementById(`q-hint-${qIdx}`);
+      questions.forEach((q, idx) => {
+        const selected = document.querySelector(`input[name="q_${idx}"]:checked`);
+        const hintEl = document.getElementById(`hint_${idx}`);
         hintEl.classList.remove("hidden");
-
-        if (selected && parseInt(selected.value, 10) === qObj.answer) {
+        if (selected && Number(selected.value) === q.answer) {
           score++;
-          card.className = "p-4 md:p-5 rounded-2xl border-2 border-emerald-400 bg-emerald-50/70 transition";
-          hintEl.className = "mt-3 text-xs font-bold px-3 py-2 rounded-lg bg-emerald-100 text-emerald-900";
+          hintEl.className = "mt-2.5 text-xs font-bold p-2.5 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200";
           hintEl.textContent = "✓ إجابة صحيحة! أحسنت يا بطل.";
         } else {
-          card.className = "p-4 md:p-5 rounded-2xl border-2 border-red-300 bg-red-50/70 transition";
-          hintEl.className = "mt-3 text-xs font-bold px-3 py-2 rounded-lg bg-red-100 text-red-900";
-          hintEl.textContent = `✗ حاول مرة أخرى — تلميح: ${qObj.hint}`;
+          hintEl.className = "mt-2.5 text-xs font-bold p-2.5 rounded-lg bg-red-50 text-red-800 border border-red-200";
+          hintEl.textContent = `✗ تلميح: ${q.hint}`;
         }
       });
-
       const badge = document.getElementById("quiz-score-badge");
-      badge.classList.remove("hidden");
       badge.textContent = `الدرجة: ${toArabicDigits(score)} / ${toArabicDigits(questions.length)}`;
-
+      badge.classList.remove("hidden");
       const fb = document.getElementById("quiz-feedback");
       fb.classList.remove("hidden");
-
-      if (score === questions.length) {
-        fb.className = "mt-5 p-4 rounded-2xl border-2 border-emerald-400 bg-emerald-50 text-emerald-900 text-sm font-bold leading-relaxed";
-        fb.textContent = "🎉 ممتاز جداً! حصلت على الدرجة الكاملة! أنت جاهز تماماً لتحقيق التفوق في إعادة التقييم.";
-      } else if (score >= Math.ceil(questions.length * 0.6)) {
-        fb.className = "mt-5 p-4 rounded-2xl border-2 border-amber-400 bg-amber-50 text-amber-900 text-sm font-bold leading-relaxed";
-        fb.textContent = "👏 عمل رائع وتقدم جيد! راجع التلميحات في الأسئلة التي أخطأت فيها وأعد المحاولة لتصل للدرجة الكاملة.";
+      if (score >= 5) {
+        fb.className = "mt-5 p-4 rounded-2xl border-2 text-sm font-bold leading-relaxed bg-emerald-50 border-emerald-300 text-emerald-900";
+        fb.textContent = "ممتاز! لقد حققت درجة عالية تدل على إتقانك لدروس الهندسة والنسبة وتقديرها والمعادلات المئوية. استعد للتقييم القادم بثقة!";
       } else {
-        fb.className = "mt-5 p-4 rounded-2xl border-2 border-red-300 bg-red-50 text-red-900 text-sm font-bold leading-relaxed";
-        fb.textContent = "💪 لا بأس يا بطل! اقرأ التلميحات بعناية وراجع الدرس مع الأستاذ ثم أعد حل ورقة العمل مرة أخرى.";
+        fb.className = "mt-5 p-4 rounded-2xl border-2 text-sm font-bold leading-relaxed bg-amber-50 border-amber-300 text-amber-900";
+        fb.textContent = "محاولة جيدة! راجع بطاقات القوانين والتلميحات الظاهرة تحت الأسئلة وأعد المحاولة للوصول إلى ٥ من ٦ أو أكثر.";
       }
     }
 
@@ -891,76 +663,47 @@
       renderQuiz(LEVEL_DATA[currentLevelKey].questions);
     }
 
-    // نسخ الرابط المباشر للطالب (باستخدام document.execCommand للتوافق التام)
-    function copyStudentLink() {
-      const base = window.location.href.split("?")[0];
-      const targetUrl = currentStudent
-        ? `${base}?id=${encodeURIComponent(currentStudent.id)}`
-        : `${base}?level=${encodeURIComponent(currentLevelKey)}`;
-
-      const tempInput = document.createElement("input");
-      tempInput.value = targetUrl;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      document.execCommand("copy");
-      document.body.removeChild(tempInput);
-
-      showToast("تم نسخ الرابط المباشر بنجاح! يمكنك إرساله الآن.");
-    }
-
-    function showToast(message) {
-      const toast = document.getElementById("toast");
-      document.getElementById("toast-msg").textContent = message;
-      toast.classList.remove("hidden");
-      setTimeout(() => toast.classList.add("hidden"), 3000);
+    function showDashboard() {
+      document.getElementById("login-view").classList.add("hidden");
+      document.getElementById("dashboard-view").classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function goBackHome() {
       document.getElementById("dashboard-view").classList.add("hidden");
       document.getElementById("login-view").classList.remove("hidden");
-      if (window.history && window.history.replaceState) {
-        window.history.replaceState({}, "", window.location.pathname);
-      }
     }
 
-    // ==================== قراءة معاملات الرابط عند التحميل ====================
-    window.addEventListener("DOMContentLoaded", () => {
-      const params = new URLSearchParams(window.location.search);
-      const idParam = params.get("id");
-      const nameParam = params.get("name");
-      const levelParam = params.get("level");
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-msg").textContent = msg;
+      toast.classList.remove("hidden");
+      setTimeout(() => toast.classList.add("hidden"), 2500);
+    }
 
-      if (idParam) {
-        const cleanId = idParam.trim().replace(/^\$/, "");
-        const student = STUDENTS.find(s => s.id.toLowerCase() === cleanId.toLowerCase());
-        if (student) {
-          openStudentView(student);
-          return;
-        }
+    function copyStudentLink() {
+      const url = new URL(window.location.href);
+      url.search = "";
+      if (currentStudent) {
+        url.searchParams.set("student", currentStudent.id);
+      } else {
+        url.searchParams.set("level", currentLevelKey);
       }
+      navigator.clipboard.writeText(url.toString())
+        .then(() => showToast("تم نسخ رابط الطالب المباشر بنجاح!"))
+        .catch(() => showToast("الرابط جاهز في شريط العنوان"));
+    }
 
-      if (nameParam) {
-        const query = nameParam.trim();
-        const student = STUDENTS.find(s => s.name.includes(query));
-        if (student) {
-          openStudentView(student);
-          return;
-        }
-      }
-
-      if (levelParam) {
-        openLevelView(levelParam.toLowerCase());
-        return;
-      }
-
-      // تفعيل زر Enter في حقل رقم الهوية
-      const inputId = document.getElementById("input-id");
-      if (inputId) {
-        inputId.addEventListener("keydown", e => {
-          if (e.key === "Enter") loginById();
-        });
-      }
-    });
+    // الفتح التلقائي من الرابط المباشر (?student=s1 أو ?level=zero)
+    const params = new URLSearchParams(window.location.search);
+    const pStudent = params.get("student");
+    const pLevel = params.get("level");
+    if (pStudent) {
+      const st = STUDENTS.find(s => s.id === pStudent);
+      if (st) renderStudentDashboard(st);
+    } else if (pLevel && LEVEL_DATA[pLevel]) {
+      openLevelView(pLevel);
+    }
   </script>
 </body>
 </html>
